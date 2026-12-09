@@ -1,0 +1,8 @@
+# Smart Shift Advisors review draft.
+# Replace REPLACE-WITH-YOUR-DOMAIN.example before you publish.
+# Do not turn hosting on until bracketed placeholders in the HTML are filled in.
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://REPLACE-WITH-YOUR-DOMAIN.example/sitemap.xml
